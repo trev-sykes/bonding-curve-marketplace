@@ -1,0 +1,4 @@
+/contracts/.env
+/contracts/out
+/contracts/cache
+/frontend/.env
